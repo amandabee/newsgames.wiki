@@ -4,5 +4,6 @@ Welcome to the newsgames wiki!
 
 All the files in `/public_html/` are public. 
 
-http://digitalstorage.journalism.cuny.edu/{your user name}/{folder name}
+And the URL structure is as follows:
+`http://digitalstorage.journalism.cuny.edu/{your user name}/{folder name}`
 
