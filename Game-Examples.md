@@ -1,4 +1,9 @@
+# Me
+I built a series of games for Gotham Gazette. They're gone now. 
 
+
+# Basics
+Teachers have been using games since forever. [Bird Song Hero](https://academy.allaboutbirds.org/bird-song-hero/) via [Laughing Squid](http://laughingsquid.com/bird-song-hero-an-interactive-game-that-teaches-users-how-to-recognize-bird-songs/) 
 
 [Shit VCs Say](https://www.buzzfeed.com/westleyargentum/stuff-vcs-say); [code](https://github.com/buzzfeed-openlab/shit-vcs-say)
 [Lou Reed, American Patriot](https://www.billoreilly.com/quiz?action=viewQuiz&quizID=1263)
@@ -20,4 +25,3 @@ Craig Silverman's Fake News Checklists -- [this one](https://www.buzzfeed.com/cr
 + [Feb 17](https://www.buzzfeed.com/janelytvynenko/fake-news-quiz-feb17) 
 
 
-[Gotham Gazette Games](https://github.com/GothamGazette) -- they fell pray to poor archiving. Which is worth keeping in mind -- apps have a shelflife. [Balance](http://www.gothamgazette.com/index.php/economy/130-fix-the-budget) is still live.  
