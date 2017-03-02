@@ -1,3 +1,5 @@
+
+
 [Shit VCs Say](https://www.buzzfeed.com/westleyargentum/stuff-vcs-say); [code](https://github.com/buzzfeed-openlab/shit-vcs-say)
 [Lou Reed, American Patriot](https://www.billoreilly.com/quiz?action=viewQuiz&quizID=1263)
 
@@ -11,7 +13,11 @@
 # Quiz Games
 Craig Silverman's Fake News Checklists -- [this one](https://www.buzzfeed.com/craigsilverman/fake-news-checkllist-1) is a "select all that apply" -- it doesn't weight selections. 
 
-(Jane Lytvynenko)[https://www.buzzfeed.com/JaneLytvynenko]
+[Jane Lytvynenko](https://www.buzzfeed.com/JaneLytvynenko)
++ [Jan 13](https://www.buzzfeed.com/janelytvynenko/if-you-get-less-than-37-youre-getting-sucker-punched-by-fake)
 + [Jan 27](https://www.buzzfeed.com/janelytvynenko/if-you-get-37-on-this-quiz-youre-getting-sucker-punched-by-f)
 + [Feb 10](https://www.buzzfeed.com/janelytvynenko/fake-news-quiz)
 + [Feb 17](https://www.buzzfeed.com/janelytvynenko/fake-news-quiz-feb17) 
+
+
+[Gotham Gazette Games](https://github.com/GothamGazette) -- they fell pray to poor archiving. Which is worth considering. 
