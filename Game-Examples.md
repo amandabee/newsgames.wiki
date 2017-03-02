@@ -9,5 +9,9 @@
 [Click that Hood](http://click-that-hood.com/mississauga) is a game that challenges players to identify particular neighborhoods in a city. 
 
 # Quiz Games
+Craig Silverman's Fake News Checklists -- [this one](https://www.buzzfeed.com/craigsilverman/fake-news-checkllist-1) is a "select all that apply" -- it doesn't weight selections. 
 
-<https://www.buzzfeed.com/JaneLytvynenko>
+(Jane Lytvynenko)[https://www.buzzfeed.com/JaneLytvynenko]
++ [Jan 27](https://www.buzzfeed.com/janelytvynenko/if-you-get-37-on-this-quiz-youre-getting-sucker-punched-by-f)
++ [Feb 10](https://www.buzzfeed.com/janelytvynenko/fake-news-quiz)
++ [Feb 17](https://www.buzzfeed.com/janelytvynenko/fake-news-quiz-feb17) 
