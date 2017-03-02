@@ -3,6 +3,8 @@ I built a series of games for Gotham Gazette. They're gone now.
 
 [Gotham Gazette Games](https://github.com/GothamGazette) -- they fell pray to poor archiving. Which is worth keeping in mind -- apps have a shelflife. [Balance](http://www.gothamgazette.com/index.php/economy/130-fix-the-budget) is still live.  
 
+I also designed and taught a newsgames course at CUNY. Our most basic game was a simple BINGO game. (Not for nothing, most of WNYC's [2014 BINGO games](http://www.wnyc.org/story/soundcheck-grammys-bingo-2014-edition/) are gone now. I still have [the code](https://github.com/amandabee/bingo) but no demos. 
+
 
 # Basics
 Teachers have been using games since forever. [Bird Song Hero](https://academy.allaboutbirds.org/bird-song-hero/) via [Laughing Squid](http://laughingsquid.com/bird-song-hero-an-interactive-game-that-teaches-users-how-to-recognize-bird-songs/) 
