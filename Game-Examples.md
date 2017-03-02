@@ -20,4 +20,4 @@ Craig Silverman's Fake News Checklists -- [this one](https://www.buzzfeed.com/cr
 + [Feb 17](https://www.buzzfeed.com/janelytvynenko/fake-news-quiz-feb17) 
 
 
-[Gotham Gazette Games](https://github.com/GothamGazette) -- they fell pray to poor archiving. Which is worth considering. 
+[Gotham Gazette Games](https://github.com/GothamGazette) -- they fell pray to poor archiving. Which is worth keeping in mind -- apps have a shelflife. [Balance](http://www.gothamgazette.com/index.php/economy/130-fix-the-budget) is still live.  
