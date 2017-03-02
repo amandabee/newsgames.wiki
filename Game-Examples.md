@@ -7,3 +7,7 @@
 # Sorting Games
 [Do you know Africa](http://www.washingtonpost.com/wp-srv/special/world/do-you-know-africa/) is a geography quiz.
 [Click that Hood](http://click-that-hood.com/mississauga) is a game that challenges players to identify particular neighborhoods in a city. 
+
+# Quiz Games
+
+<https://www.buzzfeed.com/JaneLytvynenko>
