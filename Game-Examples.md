@@ -14,11 +14,14 @@ Teachers have been using games since forever. [Bird Song Hero](https://academy.a
 [Shit VCs Say](https://www.buzzfeed.com/westleyargentum/stuff-vcs-say); [code](https://github.com/buzzfeed-openlab/shit-vcs-say)
 [Lou Reed, American Patriot](https://www.billoreilly.com/quiz?action=viewQuiz&quizID=1263)
 
-
-
 # Quiz Games
-
 You can make a quiz that isn't technical at all and it might still be kind of cool. [World Cup Countries](http://newsgamery.tumblr.com/post/88598564432/skunkbear-heres-a-birds-eye-view-of-the-world) 
+
+And we could have a long debate about whether [Voldemort v. Bannon](https://www.buzzfeed.com/jessicamisener/who-said-it-steve-bannon-or-lord-voldemort) is news, but I argue that it actually does a nice job of explaining who a public figure is, to a group of people who were trying to wrap their heads around just that. And it is a handy way to incorporate Harry Potter into a policy conversation.
+
+It's been a while since I saw a really punitive quiz, but you want to explain the answer. Otherwise it's not actually fun and no one learns anything. 
+
+![Answer](https://github.com/amandabee/newsgames/blob/master/quiz_answer_behavior.png?raw=true)
 
 Craig Silverman's Fake News Checklists -- [this one](https://www.buzzfeed.com/craigsilverman/fake-news-checkllist-1) is a "select all that apply" -- it doesn't weight selections. 
 
