@@ -1,9 +1,13 @@
 # Me
 I built a series of games for Gotham Gazette. They're gone now. 
 
-[Gotham Gazette Games](https://github.com/GothamGazette) -- they fell pray to poor archiving. Which is worth keeping in mind -- apps have a shelflife. [Balance](http://www.gothamgazette.com/index.php/economy/130-fix-the-budget) is still live.  
+[Gotham Gazette Games](https://github.com/GothamGazette) -- they fell pray to poor archiving. Which is worth keeping in mind -- apps have a shelflife. 
 
-I also designed and taught a newsgames course at CUNY. Our most basic game was a simple BINGO game. (Not for nothing, most of WNYC's [2014 BINGO games](http://www.wnyc.org/story/soundcheck-grammys-bingo-2014-edition/) are gone now. I still have [the code](https://github.com/amandabee/bingo) but no demos. 
+[Balance](http://www.gothamgazette.com/index.php/economy/130-fix-the-budget) is still live.  
+
+I also designed and taught a newsgames course at CUNY. 
+
+Our most basic game was a simple BINGO game. (Not for nothing, most of WNYC's [2014 BINGO games](http://www.wnyc.org/story/soundcheck-grammys-bingo-2014-edition/) are gone now. I still have [the code](https://github.com/amandabee/bingo) but no demos. 
 
 [![A BINGO game](http://68.media.tumblr.com/d4bfb06f069a095b8c111251b97a8a8e/tumblr_n4swsu0HiT1rkmkfjo1_1280.jpg)](http://newsgamery.tumblr.com/post/84821170332/undergradhist-professorial-coping-strategy-1)
 
